@@ -1,0 +1,13 @@
+[project]
+name = "chat-bot-agent-local"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.2.24",
+    "ollama>=0.6.3",
+]
